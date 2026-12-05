@@ -1,0 +1,991 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//garmin-coach//plan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coach · Training
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-05:bike_long@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261205T110000
+DTEND;TZID=Europe/Berlin:20261205T122500
+SUMMARY:🚴 Lange Ausfahrt · 85 min
+DESCRIPTION:85 min Z2 131–150 bpm · 96–128 W\, Trittfrequenz 85–95\n
+ Winter: Indoor (Rolle/Studio) geht auch – dann reichen 75 % der Dauer\nA
+ b 75 min: 60–80 g Kohlenhydrate/h + 500–750 ml/h trinken\nDanach 5 min
+ : Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, Brustöffnu
+ ng mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Lange Ausfahrt · 85 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06:bike_easy@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261206T093000
+DTEND;TZID=Europe/Berlin:20261206T104000
+SUMMARY:🚴 Rolle locker · 70 min (statt Laufen)
+DESCRIPTION:Laufpause bis 13.12.: 70 min Z2 131–150 bpm · 96–128 W\nTr
+ ittfrequenz 90+\, leichter Gang – Knie darf nicht ziehen. ERG-Modus hilf
+ t\, die Watt zu halten\nDanach 5 min: Hüftbeuger-Dehnung im Kniestand\, O
+ pen Book in Seitenlage\, Brustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle locker · 70 min (statt Laufen)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06:mobility@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261206T180000
+DTEND;TZID=Europe/Berlin:20261206T183000
+SUMMARY:🧘 Mobility zuhause · Rolle\, Ball & Band
+DESCRIPTION:Morgen FTP-Test: heute nur locker\, Beine schonen\nFußsohle mi
+ t dem Massageball: 2× 60 s · Pause 15 s (pro Fuß 60 s)\nWaden ausrollen
+ : 2× 60 s · Pause 15 s (pro Bein)\nOberschenkel vorne ausrollen: 2× 60 
+ s · Pause 15 s (pro Bein\, oberhalb der Kniescheibe stoppen)\nGesäß mit
+  dem Massageball: 2× 60 s · Pause 15 s (pro Seite)\nBrustwirbelsäule au
+ f der Rolle: 2× 60 s · Pause 15 s\nHüftbeuger-Dehnung im Kniestand: 2×
+  45 s · Pause 10 s (pro Seite\, Kissen unters Knie)\nBeinrückseite mit d
+ em Band: 2× 45 s · Pause 10 s (pro Bein\, in Rückenlage)\nOpen Book: 2
+ × 45 s · Pause 10 s (pro Seite)\nGlute Bridge mit Band: 3× 40 s · Paus
+ e 20 s (Band über den Knien)\nClamshells mit Band: 2× 40 s · Pause 15 s
+  (pro Seite)\nWall Angels: 2× 40 s · Pause 20 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧘 Mobility zuhause · Rolle\, Ball & Band
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07:strength_upper_a@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261207T063000
+DTEND;TZID=Europe/Berlin:20261207T073000
+SUMMARY:🏋️ Oberkörper A · Brust & Schultern
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nVor der Ar
+ beit: 06:30 Start\, 5 min länger aufwärmen (der Körper ist morgens stei
+ fer)\nBankdrücken (Langhantel): 4× 6–8 · Pause 150 s (2 Wdh. Reserve)
+ \nSchrägbankdrücken (Kurzhantel): 3× 8–10 · Pause 120 s\nSchulterdr
+ ücken sitzend (Kurzhantel): 3× 8–10 · Pause 120 s\nKlimmzug Untergrif
+ f (Chin-up): 3× 6–10 · Pause 120 s (Gegengewicht zum Drücken)\nSeithe
+ ben (Kurzhantel): 4× 12–15 · Pause 60 s (langsam ablassen)\nTrizepsdr
+ ücken am Kabelturm: 3× 10–12 · Pause 60 s\nFace Pull (Kabel): 3× 15
+ –20 · Pause 60 s (Schultergesundheit)\nSchrägbank-Curl (Kurzhantel): 3
+ × 10–12 · Pause 60 s (optional – wenn Zeit (ca. 6 min))
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper A · Brust & Schultern
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07:bike_ftp_test@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261207T180000
+DTEND;TZID=Europe/Berlin:20261207T190000
+SUMMARY:🚴 FTP-Test · 20 min
+DESCRIPTION:Nur wenn HRV heute früh ≥ 55 und das Knie ruhig ist – sons
+ t verschieben\n15 min einrollen locker\, darin 3× 1 min zügig (ca. 200 W
+ ) mit 1 min locker\n5 min locker\, dann 5 min hart (ca. 190 W) zum Öffnen
+ \, danach 10 min ganz locker\n20 min so gleichmäßig wie möglich: Minute
+ n 1–10 bei 171–176 W\, geht es gut\, ab Minute 10 um 5 W steigern\, le
+ tzte 3 min alles geben – nicht wie beim letzten Test mit 200 W starten\n
+ 10 min ausrollen. FTP = 95 % der 20-min-Leistung\; Ergebnis in Einstellung
+ en\, Garmin und Rouvy eintragen\nFreie Strecke ohne Anstiege oder Rouvy-Wo
+ rkout im Leistungsmodus (nicht ERG)\, Ventilator\, 750 ml trinken\nDanach 
+ 5 min: Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, Brust
+ öffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 FTP-Test · 20 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08:bike_easy@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261208T184500
+DTEND;TZID=Europe/Berlin:20261208T193000
+SUMMARY:🚴 Rolle locker · 45 min (statt Laufen)
+DESCRIPTION:Laufpause bis 13.12.: 45 min Z2 131–150 bpm · 96–128 W\nTr
+ ittfrequenz 90+\, leichter Gang – Knie darf nicht ziehen. ERG-Modus hilf
+ t\, die Watt zu halten\nDanach 5 min: Hüftbeuger-Dehnung im Kniestand\, O
+ pen Book in Seitenlage\, Brustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle locker · 45 min (statt Laufen)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08:short_workout@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261208T200000
+DTEND;TZID=Europe/Berlin:20261208T202000
+SUMMARY:🏋️ Kurz-Workout · Core & Oberkörper (zuhause)
+DESCRIPTION:Morgens MRT Knie: Metall ablegen\, Überweisung und Karte mitne
+ hmen\nWarm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needle\, W
+ all Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nLiegestütze: 3
+ × 12–20 · Pause 45 s (2 Wdh. vor Muskelversagen)\nPike-Liegestütze: 3
+ × 8–12 · Pause 45 s (Schultern)\nDead Bug: 3× 10–12 · Pause 30 s (
+ pro Seite)\nSeitstütz: 2× 40 s · Pause 30 s (pro Seite)\nBicycle Crunch
+ : 2× 20 · Pause 30 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Kurz-Workout · Core & Oberkörper (zuhause)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09:strength_lower_hip@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261209T063000
+DTEND;TZID=Europe/Berlin:20261209T070500
+SUMMARY:🏋️ Beine ohne Kniebelastung · Po & Rückseite
+DESCRIPTION:Vor der Arbeit: 06:30 Start\, 5 min länger aufwärmen (der Kö
+ rper ist morgens steifer)\nHip Thrust (Langhantel\, Bank): 3× 8–12 · P
+ ause 90 s (Füße so\, dass das Knie ca. 90° hat – nicht tiefer)\nRumä
+ nisches Kreuzheben: 3× 8–10 · Pause 120 s (Knie bleiben fast gestreckt
+ )\nHüftabduktion am Kabelzug: 3× 12–15 · Pause 60 s (pro Seite)\nWade
+ nheben stehend: 3× 12–15 · Pause 45 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Beine ohne Kniebelastung · Po & Rückseite
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09:swim_technique@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261209T180000
+DTEND;TZID=Europe/Berlin:20261209T183500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: 2er-Atmung\, dabei pro Bahn
+  die Seite wechseln (eine Bahn rechts\, eine links) – genug Luft und tro
+ tzdem gleichmäßig\nLeo-Vetter-Bad: 07:00–22:00\, Einlass bis ca. 21:00
+ \nStufe 2 von 4 · Ziel 750 m am Stück\n200 m einschwimmen\n6× 25 m Tech
+ nik (Abschlag\, Fäuste\, Atemseite wechseln) · 20 s Pause\n8× 50 m Krau
+ l gleichmäßig · 20–30 s Pause\n100 m ausschwimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10:bike_easy@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261210T180000
+DTEND;TZID=Europe/Berlin:20261210T183500
+SUMMARY:🚴 Rolle locker · 35 min (statt Laufen)
+DESCRIPTION:Laufpause bis 13.12.: 35 min Z2 131–150 bpm · 96–128 W\nTr
+ ittfrequenz 90+\, leichter Gang – Knie darf nicht ziehen. ERG-Modus hilf
+ t\, die Watt zu halten\nDanach 5 min: Hüftbeuger-Dehnung im Kniestand\, O
+ pen Book in Seitenlage\, Brustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle locker · 35 min (statt Laufen)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11:strength_upper_b@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261211T063000
+DTEND;TZID=Europe/Berlin:20261211T073000
+SUMMARY:🏋️ Oberkörper B · Rücken & Arme
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nKlimmzug O
+ bergriff (Pull-up): 4× 6–8 · Pause 150 s (ohne Zusatzgewicht starten\,
+  wenn nötig)\nRudern brustgestützt (Kurzhantel): 3× 8–10 · Pause 120
+  s\nLatziehen Obergriff: 3× 10–12 · Pause 90 s\nBankdrücken (Kurzhant
+ el): 3× 8–10 · Pause 120 s\nReverse Flys auf der Schrägbank: 3× 12
+ –15 · Pause 60 s (hintere Schulter)\nBizepscurl (Kurzhantel): 3× 10–
+ 12 · Pause 60 s\nHammercurl (Kurzhantel): 2× 10–12 · Pause 60 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper B · Rücken & Arme
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12:bike_long@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261212T110000
+DTEND;TZID=Europe/Berlin:20261212T123500
+SUMMARY:🚴 Lange Ausfahrt · 95 min
+DESCRIPTION:95 min Z2 131–150 bpm · 96–128 W\, Trittfrequenz 85–95\n
+ Winter: Indoor (Rolle/Studio) geht auch – dann reichen 75 % der Dauer\nA
+ b 75 min: 60–80 g Kohlenhydrate/h + 500–750 ml/h trinken\nDanach 5 min
+ : Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, Brustöffnu
+ ng mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Lange Ausfahrt · 95 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13:bike_easy@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261213T093000
+DTEND;TZID=Europe/Berlin:20261213T104000
+SUMMARY:🚴 Rolle locker · 70 min (statt Laufen)
+DESCRIPTION:Laufpause bis 13.12.: 70 min Z2 131–150 bpm · 96–128 W\nTr
+ ittfrequenz 90+\, leichter Gang – Knie darf nicht ziehen. ERG-Modus hilf
+ t\, die Watt zu halten\nDanach 5 min: Hüftbeuger-Dehnung im Kniestand\, O
+ pen Book in Seitenlage\, Brustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle locker · 70 min (statt Laufen)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13:swim_endurance@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261213T150000
+DTEND;TZID=Europe/Berlin:20261213T153500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: Hand taucht vor der Schulte
+ r ein\, nicht über die Körpermitte kreuzen\nLeo-Vetter-Bad: 10:00–19:0
+ 0\, Einlass bis ca. 18:00\nStufe 2 von 4 · Ziel 750 m am Stück\n200 m ei
+ nschwimmen\n6× 25 m Technik (Abschlag\, Fäuste\, Atemseite wechseln) · 
+ 20 s Pause\n5× 100 m Kraul gleichmäßig · 20–30 s Pause\n100 m aussch
+ wimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13:mobility@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261213T180000
+DTEND;TZID=Europe/Berlin:20261213T183000
+SUMMARY:🧘 Mobility zuhause · Rolle\, Ball & Band
+DESCRIPTION:Fußsohle mit dem Massageball: 2× 60 s · Pause 15 s (pro Fuß
+  60 s)\nWaden ausrollen: 2× 60 s · Pause 15 s (pro Bein)\nOberschenkel v
+ orne ausrollen: 2× 60 s · Pause 15 s (pro Bein\, oberhalb der Kniescheib
+ e stoppen)\nGesäß mit dem Massageball: 2× 60 s · Pause 15 s (pro Seite
+ )\nBrustwirbelsäule auf der Rolle: 2× 60 s · Pause 15 s\nHüftbeuger-De
+ hnung im Kniestand: 2× 45 s · Pause 10 s (pro Seite\, Kissen unters Knie
+ )\nBeinrückseite mit dem Band: 2× 45 s · Pause 10 s (pro Bein\, in Rüc
+ kenlage)\nOpen Book: 2× 45 s · Pause 10 s (pro Seite)\nGlute Bridge mit 
+ Band: 3× 40 s · Pause 20 s (Band über den Knien)\nClamshells mit Band: 
+ 2× 40 s · Pause 15 s (pro Seite)\nWall Angels: 2× 40 s · Pause 20 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧘 Mobility zuhause · Rolle\, Ball & Band
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14:strength_upper_a@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261214T063000
+DTEND;TZID=Europe/Berlin:20261214T071500
+SUMMARY:🏋️ Oberkörper A · Brust & Schultern (leicht)
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nVor der Ar
+ beit: 06:30 Start\, 5 min länger aufwärmen (der Körper ist morgens stei
+ fer)\nBankdrücken (Langhantel): 3× 6–8 · Pause 150 s (leicht\, RPE 6
+ –7 · 2 Wdh. Reserve)\nSchrägbankdrücken (Kurzhantel): 2× 8–10 · P
+ ause 120 s (leicht\, RPE 6–7)\nSchulterdrücken sitzend (Kurzhantel): 2
+ × 8–10 · Pause 120 s (leicht\, RPE 6–7)\nKlimmzug Untergriff (Chin-u
+ p): 2× 6–10 · Pause 120 s (leicht\, RPE 6–7 · Gegengewicht zum Drü
+ cken)\nSeitheben (Kurzhantel): 3× 12–15 · Pause 60 s (leicht\, RPE 6
+ –7 · langsam ablassen)\nTrizepsdrücken am Kabelturm: 2× 10–12 · Pa
+ use 60 s (leicht\, RPE 6–7)\nFace Pull (Kabel): 2× 15–20 · Pause 60 
+ s (leicht\, RPE 6–7 · Schultergesundheit)\nSchrägbank-Curl (Kurzhantel
+ ): 2× 10–12 · Pause 60 s (leicht\, RPE 6–7 · optional – wenn Zeit
+  (ca. 6 min))
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper A · Brust & Schultern (leicht)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-14:bike_sweetspot@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261214T180000
+DTEND;TZID=Europe/Berlin:20261214T184300
+SUMMARY:🚴 Rolle Sweet Spot · 2× 10 min
+DESCRIPTION:10 min einrollen\, die letzten 3 min etwas zügiger\n2× 10 min
+  Sweet Spot 150–159 W (88–93 % FTP) · 5 min locker dazwischen\nTrittf
+ requenz 85–95\, gleichmäßig – „angenehm hart“\, sprechen nur in 
+ kurzen Sätzen\n8 min ausrollen\, danach 500 ml mit Kohlenhydraten + Prote
+ in\, dann Beine kurz\nHusten\, Knie oder Ampel gelb: nur locker fahren\nDa
+ nach 5 min: Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, B
+ rustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle Sweet Spot · 2× 10 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15:club_tuesday@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261215T184500
+DTEND;TZID=Europe/Berlin:20261215T194000
+SUMMARY:🏃 Tuesday Athletics · Intervalle (halbiert)
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\nProgramm 
+ laut Club\, eigene Zielbereiche:\nLange Intervalle: Z4 160–173 bpm · 3:
+ 56–4:08 /km\nKurze Intervalle: Z5 174–193 bpm · 3:37–3:49 /km\nTrab
+ pausen und Ein-/Auslaufen Z2 131–150 bpm\nEntlastungswoche: nur die Häl
+ fte der Wiederholungen\nDanach 5 min: Herabschauender Hund mit einbeinigem
+  Waden-Stretch\, Hüftbeuger-Dehnung im Kniestand\, Beinrückseite mit dem
+  Band in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Tuesday Athletics · Intervalle (halbiert)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16:strength_lower@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261216T063000
+DTEND;TZID=Europe/Berlin:20261216T070700
+SUMMARY:🏋️ Unterkörper · knieschonend (leicht)
+DESCRIPTION:Warm-up 5 min: Sprunggelenk-Mobilisation mit dem Band\, Glute B
+ ridge mit dem Band\, Fire Hydrant im Vierfüßlerstand\, Leg-Swings vor/zu
+ rück und seitlich\nVor der Arbeit: 06:30 Start\, 5 min länger aufwärmen
+  (der Körper ist morgens steifer)\nWandsitz flach (isometrisch): 3× 45 s
+  · Pause 60 s (leicht\, RPE 6–7 · Knie nur 45–60° gebeugt\, Schmerz
+  max. 3/10)\nRumänisches Kreuzheben: 2× 8–10 · Pause 120 s (leicht\, 
+ RPE 6–7 · Knie bleiben fast gestreckt)\nHip Thrust (Langhantel\, Bank):
+  2× 8–12 · Pause 90 s (leicht\, RPE 6–7 · Po)\nBeinpresse (kurzer B
+ ereich): 2× 10–12 · Pause 120 s (leicht\, RPE 6–7 · nur bis ca. 60
+ ° Kniebeugung\, Füße hoch auf der Platte)\nHüftabduktion am Kabelzug: 
+ 2× 12–15 · Pause 60 s (leicht\, RPE 6–7 · pro Seite – führt die 
+ Kniescheibe)\nBeinbeuger (Maschine): 2× 10–12 · Pause 60 s (leicht\, R
+ PE 6–7)\nWadenheben stehend: 2× 12–15 · Pause 45 s (leicht\, RPE 6
+ –7 · Achillessehne fürs Laufen)\nDanach 5 min: Beinrückseite mit dem 
+ Band in Rückenlage\, Figure-4-Stretch in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Unterkörper · knieschonend (leicht)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16:swim_technique@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261216T180000
+DTEND;TZID=Europe/Berlin:20261216T183500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: 2er-Atmung\, dabei pro Bahn
+  die Seite wechseln (eine Bahn rechts\, eine links) – genug Luft und tro
+ tzdem gleichmäßig\nLeo-Vetter-Bad: 07:00–22:00\, Einlass bis ca. 21:00
+ \nStufe 2 von 4 · Ziel 750 m am Stück\n200 m einschwimmen\n6× 25 m Tech
+ nik (Abschlag\, Fäuste\, Atemseite wechseln) · 20 s Pause\n8× 50 m Krau
+ l gleichmäßig · 20–30 s Pause\n100 m ausschwimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17:club_breuninger@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261217T180000
+DTEND;TZID=Europe/Berlin:20261217T184000
+SUMMARY:🏃 Breuninger Run · 8 km locker
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\n8 km easy
+ \, Z2 131–150 bpm · 4:54–5:26 /km\nGesprächstempo\, nicht mitziehen 
+ lassen\nDanach 5 min: Herabschauender Hund mit einbeinigem Waden-Stretch\,
+  Hüftbeuger-Dehnung im Kniestand\, Beinrückseite mit dem Band in Rücken
+ lage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Breuninger Run · 8 km locker
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18:strength_upper_b@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261218T063000
+DTEND;TZID=Europe/Berlin:20261218T071500
+SUMMARY:🏋️ Oberkörper B · Rücken & Arme (leicht)
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nKlimmzug O
+ bergriff (Pull-up): 3× 6–8 · Pause 150 s (leicht\, RPE 6–7 · ohne Z
+ usatzgewicht starten\, wenn nötig)\nRudern brustgestützt (Kurzhantel): 2
+ × 8–10 · Pause 120 s (leicht\, RPE 6–7)\nLatziehen Obergriff: 2× 10
+ –12 · Pause 90 s (leicht\, RPE 6–7)\nBankdrücken (Kurzhantel): 2× 8
+ –10 · Pause 120 s (leicht\, RPE 6–7)\nReverse Flys auf der Schrägban
+ k: 2× 12–15 · Pause 60 s (leicht\, RPE 6–7 · hintere Schulter)\nBiz
+ epscurl (Kurzhantel): 2× 10–12 · Pause 60 s (leicht\, RPE 6–7)\nHamm
+ ercurl (Kurzhantel): 2× 10–12 · Pause 60 s (leicht\, RPE 6–7)
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper B · Rücken & Arme (leicht)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19:club_runs_n_rolls@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261219T091500
+DTEND;TZID=Europe/Berlin:20261219T095500
+SUMMARY:🏃 Runs n Rolls · 8 km (optional)
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\n8 km easy
+ \, Z2 131–150 bpm\nWenn du hingehst: die Ausfahrt danach um 25 % kürzen
+ \nDanach 5 min: Herabschauender Hund mit einbeinigem Waden-Stretch\, Hüft
+ beuger-Dehnung im Kniestand\, Beinrückseite mit dem Band in Rückenlage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19:bike_long@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261219T110000
+DTEND;TZID=Europe/Berlin:20261219T121500
+SUMMARY:🚴 Lange Ausfahrt · 75 min
+DESCRIPTION:75 min Z2 131–150 bpm · 96–128 W\, Trittfrequenz 85–95\n
+ Winter: Indoor (Rolle/Studio) geht auch – dann reichen 75 % der Dauer\nA
+ b 75 min: 60–80 g Kohlenhydrate/h + 500–750 ml/h trinken\nDanach 5 min
+ : Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, Brustöffnu
+ ng mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Lange Ausfahrt · 75 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20:run_long@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261220T093000
+DTEND;TZID=Europe/Berlin:20261220T103000
+SUMMARY:🏃 Langer Lauf · 60 min
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\nMit Pace 
+ & Pastry: 20 min vorher locker einlaufen (z. B. zum Treffpunkt)\, dann die
+  8 km mit dem Club = 60 min gesamt\nOhne Club: 60 min allein\, gleichmäß
+ ig Z2 131–150 bpm · 4:54–5:26 /km\nAb 75 min: 30–60 g Kohlenhydrate
+ /h mitnehmen (Darmtraining fürs Ironman)\nDanach 5 min: Herabschauender H
+ und mit einbeinigem Waden-Stretch\, Hüftbeuger-Dehnung im Kniestand\, Bei
+ nrückseite mit dem Band in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Langer Lauf · 60 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20:swim_endurance@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+DTEND;TZID=Europe/Berlin:20261220T153500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: Hand taucht vor der Schulte
+ r ein\, nicht über die Körpermitte kreuzen\nLeo-Vetter-Bad: 10:00–19:0
+ 0\, Einlass bis ca. 18:00\nStufe 2 von 4 · Ziel 750 m am Stück\n200 m ei
+ nschwimmen\n6× 25 m Technik (Abschlag\, Fäuste\, Atemseite wechseln) · 
+ 20 s Pause\n5× 100 m Kraul gleichmäßig · 20–30 s Pause\n100 m aussch
+ wimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20:mobility@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261220T180000
+DTEND;TZID=Europe/Berlin:20261220T183000
+SUMMARY:🧘 Mobility zuhause · Rolle\, Ball & Band
+DESCRIPTION:Fußsohle mit dem Massageball: 2× 60 s · Pause 15 s (pro Fuß
+  60 s)\nWaden ausrollen: 2× 60 s · Pause 15 s (pro Bein)\nOberschenkel v
+ orne ausrollen: 2× 60 s · Pause 15 s (pro Bein\, oberhalb der Kniescheib
+ e stoppen)\nGesäß mit dem Massageball: 2× 60 s · Pause 15 s (pro Seite
+ )\nBrustwirbelsäule auf der Rolle: 2× 60 s · Pause 15 s\nHüftbeuger-De
+ hnung im Kniestand: 2× 45 s · Pause 10 s (pro Seite\, Kissen unters Knie
+ )\nBeinrückseite mit dem Band: 2× 45 s · Pause 10 s (pro Bein\, in Rüc
+ kenlage)\nOpen Book: 2× 45 s · Pause 10 s (pro Seite)\nGlute Bridge mit 
+ Band: 3× 40 s · Pause 20 s (Band über den Knien)\nClamshells mit Band: 
+ 2× 40 s · Pause 15 s (pro Seite)\nWall Angels: 2× 40 s · Pause 20 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧘 Mobility zuhause · Rolle\, Ball & Band
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21:strength_upper_a@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261221T063000
+DTEND;TZID=Europe/Berlin:20261221T073000
+SUMMARY:🏋️ Oberkörper A · Brust & Schultern
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nVor der Ar
+ beit: 06:30 Start\, 5 min länger aufwärmen (der Körper ist morgens stei
+ fer)\nBankdrücken (Langhantel): 4× 6–8 · Pause 150 s (2 Wdh. Reserve)
+ \nSchrägbankdrücken (Kurzhantel): 3× 8–10 · Pause 120 s\nSchulterdr
+ ücken sitzend (Kurzhantel): 3× 8–10 · Pause 120 s\nKlimmzug Untergrif
+ f (Chin-up): 3× 6–10 · Pause 120 s (Gegengewicht zum Drücken)\nSeithe
+ ben (Kurzhantel): 4× 12–15 · Pause 60 s (langsam ablassen)\nTrizepsdr
+ ücken am Kabelturm: 3× 10–12 · Pause 60 s\nFace Pull (Kabel): 3× 15
+ –20 · Pause 60 s (Schultergesundheit)\nSchrägbank-Curl (Kurzhantel): 3
+ × 10–12 · Pause 60 s (optional – wenn Zeit (ca. 6 min))
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper A · Brust & Schultern
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21:bike_sweetspot@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261221T180000
+DTEND;TZID=Europe/Berlin:20261221T185900
+SUMMARY:🚴 Rolle Sweet Spot · 2× 18 min
+DESCRIPTION:10 min einrollen\, die letzten 3 min etwas zügiger\n2× 18 min
+  Sweet Spot 150–159 W (88–93 % FTP) · 5 min locker dazwischen\nTrittf
+ requenz 85–95\, gleichmäßig – „angenehm hart“\, sprechen nur in 
+ kurzen Sätzen\n8 min ausrollen\, danach 500 ml mit Kohlenhydraten + Prote
+ in\, dann Beine kurz\nHusten\, Knie oder Ampel gelb: nur locker fahren\nDa
+ nach 5 min: Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, B
+ rustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle Sweet Spot · 2× 18 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22:club_tuesday@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261222T184500
+DTEND;TZID=Europe/Berlin:20261222T193500
+SUMMARY:🏃 Tuesday Athletics · lockere Runde
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\nGemütlic
+ h mitlaufen\, Z2 131–150 bpm · 4:54–5:26 /km\nDanach 5 min: Herabscha
+ uender Hund mit einbeinigem Waden-Stretch\, Hüftbeuger-Dehnung im Kniesta
+ nd\, Beinrückseite mit dem Band in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Tuesday Athletics · lockere Runde
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22:short_workout@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261222T200000
+DTEND;TZID=Europe/Berlin:20261222T202000
+SUMMARY:🏋️ Kurz-Workout · Core & Oberkörper (zuhause)
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nLiegestüt
+ ze: 3× 12–20 · Pause 45 s (2 Wdh. vor Muskelversagen)\nPike-Liegestüt
+ ze: 3× 8–12 · Pause 45 s (Schultern)\nDead Bug: 3× 10–12 · Pause 3
+ 0 s (pro Seite)\nSeitstütz: 2× 40 s · Pause 30 s (pro Seite)\nBicycle C
+ runch: 2× 20 · Pause 30 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Kurz-Workout · Core & Oberkörper (zuhause)
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23:strength_lower@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261223T063000
+DTEND;TZID=Europe/Berlin:20261223T072000
+SUMMARY:🏋️ Unterkörper · knieschonend
+DESCRIPTION:Warm-up 5 min: Sprunggelenk-Mobilisation mit dem Band\, Glute B
+ ridge mit dem Band\, Fire Hydrant im Vierfüßlerstand\, Leg-Swings vor/zu
+ rück und seitlich\nVor der Arbeit: 06:30 Start\, 5 min länger aufwärmen
+  (der Körper ist morgens steifer)\nWandsitz flach (isometrisch): 4× 45 s
+  · Pause 60 s (Knie nur 45–60° gebeugt\, Schmerz max. 3/10)\nRumänisc
+ hes Kreuzheben: 3× 8–10 · Pause 120 s (Knie bleiben fast gestreckt)\nH
+ ip Thrust (Langhantel\, Bank): 3× 8–12 · Pause 90 s (Po)\nBeinpresse (
+ kurzer Bereich): 3× 10–12 · Pause 120 s (nur bis ca. 60° Kniebeugung\
+ , Füße hoch auf der Platte)\nHüftabduktion am Kabelzug: 3× 12–15 · 
+ Pause 60 s (pro Seite – führt die Kniescheibe)\nBeinbeuger (Maschine): 
+ 3× 10–12 · Pause 60 s\nWadenheben stehend: 3× 12–15 · Pause 45 s (
+ Achillessehne fürs Laufen)\nDanach 5 min: Beinrückseite mit dem Band in 
+ Rückenlage\, Figure-4-Stretch in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Unterkörper · knieschonend
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23:swim_technique@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261223T180000
+DTEND;TZID=Europe/Berlin:20261223T183500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: 2er-Atmung\, dabei pro Bahn
+  die Seite wechseln (eine Bahn rechts\, eine links) – genug Luft und tro
+ tzdem gleichmäßig\nLeo-Vetter-Bad: 07:00–22:00\, Einlass bis ca. 21:00
+ \nStufe 2 von 4 · Ziel 750 m am Stück\n200 m einschwimmen\n6× 25 m Tech
+ nik (Abschlag\, Fäuste\, Atemseite wechseln) · 20 s Pause\n8× 50 m Krau
+ l gleichmäßig · 20–30 s Pause\n100 m ausschwimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24:club_breuninger@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261224T180000
+DTEND;TZID=Europe/Berlin:20261224T184000
+SUMMARY:🏃 Breuninger Run · 8 km locker
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\n8 km easy
+ \, Z2 131–150 bpm · 4:54–5:26 /km\nGesprächstempo\, nicht mitziehen 
+ lassen\nDanach 5 min: Herabschauender Hund mit einbeinigem Waden-Stretch\,
+  Hüftbeuger-Dehnung im Kniestand\, Beinrückseite mit dem Band in Rücken
+ lage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Breuninger Run · 8 km locker
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25:strength_upper_b@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261225T063000
+DTEND;TZID=Europe/Berlin:20261225T073000
+SUMMARY:🏋️ Oberkörper B · Rücken & Arme
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nKlimmzug O
+ bergriff (Pull-up): 4× 6–8 · Pause 150 s (ohne Zusatzgewicht starten\,
+  wenn nötig)\nRudern brustgestützt (Kurzhantel): 3× 8–10 · Pause 120
+  s\nLatziehen Obergriff: 3× 10–12 · Pause 90 s\nBankdrücken (Kurzhant
+ el): 3× 8–10 · Pause 120 s\nReverse Flys auf der Schrägbank: 3× 12
+ –15 · Pause 60 s (hintere Schulter)\nBizepscurl (Kurzhantel): 3× 10–
+ 12 · Pause 60 s\nHammercurl (Kurzhantel): 2× 10–12 · Pause 60 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper B · Rücken & Arme
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26:club_runs_n_rolls@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261226T091500
+DTEND;TZID=Europe/Berlin:20261226T095500
+SUMMARY:🏃 Runs n Rolls · 8 km (optional)
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\n8 km easy
+ \, Z2 131–150 bpm\nWenn du hingehst: die Ausfahrt danach um 25 % kürzen
+ \nDanach 5 min: Herabschauender Hund mit einbeinigem Waden-Stretch\, Hüft
+ beuger-Dehnung im Kniestand\, Beinrückseite mit dem Band in Rückenlage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26:bike_long@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261226T110000
+DTEND;TZID=Europe/Berlin:20261226T125000
+SUMMARY:🚴 Lange Ausfahrt · 110 min
+DESCRIPTION:110 min Z2 131–150 bpm · 96–128 W\, Trittfrequenz 85–95\
+ nWinter: Indoor (Rolle/Studio) geht auch – dann reichen 75 % der Dauer\n
+ Ab 75 min: 60–80 g Kohlenhydrate/h + 500–750 ml/h trinken\nDanach 5 mi
+ n: Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, Brustöffn
+ ung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Lange Ausfahrt · 110 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27:run_long@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261227T093000
+DTEND;TZID=Europe/Berlin:20261227T104500
+SUMMARY:🏃 Langer Lauf · 75 min
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\nMit Pace 
+ & Pastry: 35 min vorher locker einlaufen (z. B. zum Treffpunkt)\, dann die
+  8 km mit dem Club = 75 min gesamt\nOhne Club: 75 min allein\, gleichmäß
+ ig Z2 131–150 bpm · 4:54–5:26 /km\nAb 75 min: 30–60 g Kohlenhydrate
+ /h mitnehmen (Darmtraining fürs Ironman)\nDanach 5 min: Herabschauender H
+ und mit einbeinigem Waden-Stretch\, Hüftbeuger-Dehnung im Kniestand\, Bei
+ nrückseite mit dem Band in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Langer Lauf · 75 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27:swim_endurance@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+DTEND;TZID=Europe/Berlin:20261227T153500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: Hand taucht vor der Schulte
+ r ein\, nicht über die Körpermitte kreuzen\nLeo-Vetter-Bad: 10:00–19:0
+ 0\, Einlass bis ca. 18:00\nStufe 2 von 4 · Ziel 750 m am Stück\n200 m ei
+ nschwimmen\n6× 25 m Technik (Abschlag\, Fäuste\, Atemseite wechseln) · 
+ 20 s Pause\n5× 100 m Kraul gleichmäßig · 20–30 s Pause\n100 m aussch
+ wimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27:mobility@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261227T180000
+DTEND;TZID=Europe/Berlin:20261227T183000
+SUMMARY:🧘 Mobility zuhause · Rolle\, Ball & Band
+DESCRIPTION:Fußsohle mit dem Massageball: 2× 60 s · Pause 15 s (pro Fuß
+  60 s)\nWaden ausrollen: 2× 60 s · Pause 15 s (pro Bein)\nOberschenkel v
+ orne ausrollen: 2× 60 s · Pause 15 s (pro Bein\, oberhalb der Kniescheib
+ e stoppen)\nGesäß mit dem Massageball: 2× 60 s · Pause 15 s (pro Seite
+ )\nBrustwirbelsäule auf der Rolle: 2× 60 s · Pause 15 s\nHüftbeuger-De
+ hnung im Kniestand: 2× 45 s · Pause 10 s (pro Seite\, Kissen unters Knie
+ )\nBeinrückseite mit dem Band: 2× 45 s · Pause 10 s (pro Bein\, in Rüc
+ kenlage)\nOpen Book: 2× 45 s · Pause 10 s (pro Seite)\nGlute Bridge mit 
+ Band: 3× 40 s · Pause 20 s (Band über den Knien)\nClamshells mit Band: 
+ 2× 40 s · Pause 15 s (pro Seite)\nWall Angels: 2× 40 s · Pause 20 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧘 Mobility zuhause · Rolle\, Ball & Band
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28:strength_upper_a@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261228T063000
+DTEND;TZID=Europe/Berlin:20261228T073000
+SUMMARY:🏋️ Oberkörper A · Brust & Schultern
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nVor der Ar
+ beit: 06:30 Start\, 5 min länger aufwärmen (der Körper ist morgens stei
+ fer)\nBankdrücken (Langhantel): 4× 6–8 · Pause 150 s (2 Wdh. Reserve)
+ \nSchrägbankdrücken (Kurzhantel): 3× 8–10 · Pause 120 s\nSchulterdr
+ ücken sitzend (Kurzhantel): 3× 8–10 · Pause 120 s\nKlimmzug Untergrif
+ f (Chin-up): 3× 6–10 · Pause 120 s (Gegengewicht zum Drücken)\nSeithe
+ ben (Kurzhantel): 4× 12–15 · Pause 60 s (langsam ablassen)\nTrizepsdr
+ ücken am Kabelturm: 3× 10–12 · Pause 60 s\nFace Pull (Kabel): 3× 15
+ –20 · Pause 60 s (Schultergesundheit)\nSchrägbank-Curl (Kurzhantel): 3
+ × 10–12 · Pause 60 s (optional – wenn Zeit (ca. 6 min))
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper A · Brust & Schultern
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28:bike_sweetspot@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261228T180000
+DTEND;TZID=Europe/Berlin:20261228T190300
+SUMMARY:🚴 Rolle Sweet Spot · 2× 20 min
+DESCRIPTION:10 min einrollen\, die letzten 3 min etwas zügiger\n2× 20 min
+  Sweet Spot 150–159 W (88–93 % FTP) · 5 min locker dazwischen\nTrittf
+ requenz 85–95\, gleichmäßig – „angenehm hart“\, sprechen nur in 
+ kurzen Sätzen\n8 min ausrollen\, danach 500 ml mit Kohlenhydraten + Prote
+ in\, dann Beine kurz\nHusten\, Knie oder Ampel gelb: nur locker fahren\nDa
+ nach 5 min: Hüftbeuger-Dehnung im Kniestand\, Open Book in Seitenlage\, B
+ rustöffnung mit dem Band
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚴 Rolle Sweet Spot · 2× 20 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29:club_tuesday@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261229T184500
+DTEND;TZID=Europe/Berlin:20261229T194000
+SUMMARY:🏃 Tuesday Athletics · Intervalle
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\nProgramm 
+ laut Club\, eigene Zielbereiche:\nLange Intervalle: Z4 160–173 bpm · 3:
+ 56–4:08 /km\nKurze Intervalle: Z5 174–193 bpm · 3:37–3:49 /km\nTrab
+ pausen und Ein-/Auslaufen Z2 131–150 bpm\nDanach 5 min: Herabschauender 
+ Hund mit einbeinigem Waden-Stretch\, Hüftbeuger-Dehnung im Kniestand\, Be
+ inrückseite mit dem Band in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Tuesday Athletics · Intervalle
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30:strength_lower@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261230T063000
+DTEND;TZID=Europe/Berlin:20261230T072000
+SUMMARY:🏋️ Unterkörper · knieschonend
+DESCRIPTION:Warm-up 5 min: Sprunggelenk-Mobilisation mit dem Band\, Glute B
+ ridge mit dem Band\, Fire Hydrant im Vierfüßlerstand\, Leg-Swings vor/zu
+ rück und seitlich\nVor der Arbeit: 06:30 Start\, 5 min länger aufwärmen
+  (der Körper ist morgens steifer)\nWandsitz flach (isometrisch): 4× 45 s
+  · Pause 60 s (Knie nur 45–60° gebeugt\, Schmerz max. 3/10)\nRumänisc
+ hes Kreuzheben: 3× 8–10 · Pause 120 s (Knie bleiben fast gestreckt)\nH
+ ip Thrust (Langhantel\, Bank): 3× 8–12 · Pause 90 s (Po)\nBeinpresse (
+ kurzer Bereich): 3× 10–12 · Pause 120 s (nur bis ca. 60° Kniebeugung\
+ , Füße hoch auf der Platte)\nHüftabduktion am Kabelzug: 3× 12–15 · 
+ Pause 60 s (pro Seite – führt die Kniescheibe)\nBeinbeuger (Maschine): 
+ 3× 10–12 · Pause 60 s\nWadenheben stehend: 3× 12–15 · Pause 45 s (
+ Achillessehne fürs Laufen)\nDanach 5 min: Beinrückseite mit dem Band in 
+ Rückenlage\, Figure-4-Stretch in Rückenlage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Unterkörper · knieschonend
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30:swim_technique@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261230T180000
+DTEND;TZID=Europe/Berlin:20261230T183500
+SUMMARY:🏊 Schwimmen Aufbau · 35 min
+DESCRIPTION:Warm-up 5 min: Schulterblatt-CARs\, Wall Angels (W-Y an der Wan
+ d)\, Open Book in Seitenlage\nAchte heute auf: 2er-Atmung\, dabei pro Bahn
+  die Seite wechseln (eine Bahn rechts\, eine links) – genug Luft und tro
+ tzdem gleichmäßig\nLeo-Vetter-Bad: 07:00–22:00\, Einlass bis ca. 21:00
+ \nStufe 2 von 4 · Ziel 750 m am Stück\n200 m einschwimmen\n6× 25 m Tech
+ nik (Abschlag\, Fäuste\, Atemseite wechseln) · 20 s Pause\n8× 50 m Krau
+ l gleichmäßig · 20–30 s Pause\n100 m ausschwimmen
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏊 Schwimmen Aufbau · 35 min
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31:club_breuninger@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20261231T180000
+DTEND;TZID=Europe/Berlin:20261231T184000
+SUMMARY:🏃 Breuninger Run · 8 km locker
+DESCRIPTION:Warm-up 5 min: Leg-Swings vor/zurück und seitlich\, Sprunggele
+ nk-Mobilisation mit dem Band\, Glute Bridge mit Fersen-Betonung\n8 km easy
+ \, Z2 131–150 bpm · 4:54–5:26 /km\nGesprächstempo\, nicht mitziehen 
+ lassen\nDanach 5 min: Herabschauender Hund mit einbeinigem Waden-Stretch\,
+  Hüftbeuger-Dehnung im Kniestand\, Beinrückseite mit dem Band in Rücken
+ lage
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏃 Breuninger Run · 8 km locker
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01:strength_upper_b@garmin-coach
+DTSTAMP:20261205T131742Z
+DTSTART;TZID=Europe/Berlin:20270101T063000
+DTEND;TZID=Europe/Berlin:20270101T073000
+SUMMARY:🏋️ Oberkörper B · Rücken & Arme
+DESCRIPTION:Warm-up 5 min: BWS quer auf der Faszienrolle\, Thread the Needl
+ e\, Wall Angels (W-Y an der Wand)\, Brustöffnung mit dem Band\nKlimmzug O
+ bergriff (Pull-up): 4× 6–8 · Pause 150 s (ohne Zusatzgewicht starten\,
+  wenn nötig)\nRudern brustgestützt (Kurzhantel): 3× 8–10 · Pause 120
+  s\nLatziehen Obergriff: 3× 10–12 · Pause 90 s\nBankdrücken (Kurzhant
+ el): 3× 8–10 · Pause 120 s\nReverse Flys auf der Schrägbank: 3× 12
+ –15 · Pause 60 s (hintere Schulter)\nBizepscurl (Kurzhantel): 3× 10–
+ 12 · Pause 60 s\nHammercurl (Kurzhantel): 2× 10–12 · Pause 60 s
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏋️ Oberkörper B · Rücken & Arme
+TRIGGER:-PT45M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
